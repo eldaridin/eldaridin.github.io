@@ -2,6 +2,8 @@
 
 Sitio personal / CV construido con **React 19 + Vite 8**, con React Compiler habilitado y despliegue automático a GitHub Pages. El contenido (perfil, educación, habilidades y datos de contacto) está portado desde la versión estática de `docs/legacy/`.
 
+El diseño incluye tema claro/oscuro con el botón del encabezado. Por defecto sigue la preferencia del sistema; el botón la sobrescribe y guarda la elección en `localStorage`.
+
 ## Requisitos
 
 - Node.js 22+ (recomendado; usa [nvm](https://github.com/nvm-sh/nvm) si hace falta)
@@ -39,6 +41,7 @@ src/
 │   └── useUserProfile.js   # Perfil de GitHub + guardar en localStorage
 ├── components/
 │   ├── Section.jsx   # Encabezado común de cada sección del CV
+│   ├── ThemeToggle.jsx  # Botón claro/oscuro (sigue el sistema por defecto)
 │   ├── Spinner.jsx
 │   └── SaveButton.jsx
 ├── data/
@@ -61,6 +64,7 @@ Vitest + Testing Library (jsdom). Los tests viven junto a lo que prueban:
 
 - `src/router.test.jsx` — renderizado por ruta, 404 y perfil (con `fetch` mockeado)
 - `src/components/SaveButton.test.jsx`
+- `src/components/ThemeToggle.test.jsx` — alternancia claro/oscuro y persistencia
 
 No uses `globals` de Vitest: importa `describe/it/expect/vi` desde `vitest` explícitamente.
 

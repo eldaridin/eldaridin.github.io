@@ -9,14 +9,20 @@ export function UserProfile() {
   if (loading) return <Spinner />
 
   return (
-    <div className="profile">
-      <button type="button" onClick={goBack}>
-        Volver
-      </button>
-      <h2>{displayName}</h2>
-      <p>@{user}</p>
-      {error && <p role="alert">{error}</p>}
-      <SaveButton onClick={handleSave} />
+    <div className="profile-page">
+      <div className="profile">
+        <button type="button" className="button" onClick={goBack}>
+          Volver
+        </button>
+        <h2>{displayName}</h2>
+        <p className="profile__handle">@{user}</p>
+        {error && (
+          <p className="profile__error" role="alert">
+            {error}
+          </p>
+        )}
+        <SaveButton onClick={handleSave} />
+      </div>
     </div>
   )
 }

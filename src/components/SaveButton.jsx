@@ -15,7 +15,7 @@ export function SaveButton({ onClick }) {
   }
 
   return (
-    <button type="button" className="save-button" onClick={handleClick}>
+    <button type="button" className="button save-button" onClick={handleClick}>
       {saved ? 'Guardado ✓' : 'Guardar'}
     </button>
   )

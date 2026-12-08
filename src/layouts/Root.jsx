@@ -4,12 +4,17 @@ import { Footer } from './Footer'
 
 export function Root() {
   return (
-    <>
+    <div className="shell">
+      <a className="skip-link" href="#contenido">
+        Saltar al contenido
+      </a>
       <Header />
-      <main>
-        <Outlet />
-      </main>
-      <Footer />
-    </>
+      <div className="shell__column">
+        <main id="contenido" className="shell__main" tabIndex={-1}>
+          <Outlet />
+        </main>
+        <Footer />
+      </div>
+    </div>
   )
 }

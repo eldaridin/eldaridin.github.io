@@ -1,7 +1,7 @@
 export const portfolio = {
   name: 'Darío Antonio Rojas Monsalvez',
   shortName: 'Darío Rojas',
-  title: 'Ingeniero en informática',
+  title: 'Desarrollador Fullstack | Ingeniero en informática',
   contact: [
     {
       label: 'Email',
@@ -32,13 +32,13 @@ export const portfolio = {
     { id: 'certificaciones', label: 'Certificaciones' },
   ],
   profile:
-    'Profesional de Ciencias de la computación, especializado en el desarrollo de software.',
+    'Desarrollador Fullstack, formándose como Ingeniero en informática, especializado en el desarrollo de software. Específicamente, en la creación de aplicaciones web y móviles, con experiencia en el desarrollo de soluciones escalables y eficientes. Apasionado por la tecnología y la innovación, siempre buscando aprender y aplicar nuevas herramientas y metodologías para mejorar la calidad del software.',
   education: [
     {
       title: 'Ingeniería en informática',
       institution: 'Instituto profesional DuocUC',
       location: 'San Joaquín',
-      period: '2025 – 2029',
+      period: '(En curso) 2025 – 2029',
       detail: 'Desarrollo de software | Ciberseguridad',
     },
   ],
@@ -46,8 +46,8 @@ export const portfolio = {
     {
       title: 'Técnicas / Profesionales',
       items: [
-        'Amplio conocimiento en Back-end',
-        'Solido entendimiento en Java, Python y SQL',
+        'Amplio conocimiento en Back-end con Spring Boot y ApIs REST',
+        'Solido entendimiento en Java, Python y manejo de bases de datos SQL/NoSQL',
         'Experiencia en gestión de proyectos de software, con dominio en metodología SCRUM',
         'Análisis de Datos con Python',
       ],
