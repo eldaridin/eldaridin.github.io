@@ -27,12 +27,24 @@ export const portfolio = {
   sections: [
     { id: 'perfil', label: 'Perfil' },
     { id: 'experiencia', label: 'Experiencia' },
+    { id: 'proyectos', label: 'Proyectos' },
     { id: 'educacion', label: 'Educación' },
     { id: 'habilidades', label: 'Habilidades' },
     { id: 'certificaciones', label: 'Certificaciones' },
   ],
   profile:
     'Desarrollador Fullstack, formándose como Ingeniero en informática, especializado en el desarrollo de software. Específicamente, en la creación de aplicaciones web y móviles, con experiencia en el desarrollo de soluciones escalables y eficientes. Apasionado por la tecnología y la innovación, siempre buscando aprender y aplicar nuevas herramientas y metodologías para mejorar la calidad del software.',
+  projects: [
+    {
+      name: 'PulsoApp',
+      description: 'App móvil hecha en Kotlin (Android) para la llevar contabilidad de los gastos del mes.',
+      stack: ['Kotlin'],
+      links: [
+        { label: 'Demo', href: 'https://github.com/eldaridin/PulsoApp/releases/tag/v0.1.1-alpha' },
+        { label: 'Código', href: 'https://github.com/eldaridin/PulsoApp' },
+      ],
+    },
+  ],
   education: [
     {
       title: 'Ingeniería en informática',

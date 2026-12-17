@@ -354,6 +354,39 @@ a.contact__value:hover {
   font-size: 1rem;
 }
 
+
+/* Projects */
+
+.projects {
+  display: flex;
+  flex-direction: column;
+}
+
+.project__links {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin-top: 0.25rem;
+  list-style: none;
+}
+
+.project__links a {
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid var(--line-strong);
+  padding-bottom: 1px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.project__links a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  text-decoration: none;
+}
 /* Skills */
 
 .skills {

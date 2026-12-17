@@ -58,6 +58,61 @@ export function HomePage() {
         </div>
       </Section>
 
+      <Section id="proyectos" title="Proyectos">
+        {portfolio.projects.length > 0 ? (
+          <div className="projects">
+            {portfolio.projects.map((project) => (
+              <article className="entry project" key={project.name}>
+                <div>
+                  <h3>{project.name}</h3>
+                  {project.description && (
+                    <p className="entry__detail">{project.description}</p>
+                  )}
+                  {project.stack?.length > 0 && (
+                    <p className="entry__org">{project.stack.join(' · ')}</p>
+                  )}
+                </div>
+                {project.links?.length > 0 && (
+                  <ul className="project__links">
+                    {project.links.map((link) => (
+                      <li key={link.href}>
+                        <a
+                          href={link.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          {link.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </article>
+            ))}
+          </div>
+        ) : (
+          <article className="entry project project--template">
+            <div>
+              <h3>PulsoApp</h3>
+              <p className="entry__detail">App móvil hecha en Kotlin (Android) para la llevar contabilidad de los gastos del mes.</p>
+              <p className="entry__org">Kotlin</p>
+            </div>
+            <ul className="project__links">
+              <li>
+                <a href="https://github.com/eldaridin/PulsoApp/releases/tag/v0.1.1-alpha" target="_blank" rel="noopener noreferrer">
+                  Demo
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/eldaridin/PulsoApp" target="_blank" rel="noopener noreferrer">
+                  Código
+                </a>
+              </li>
+            </ul>
+          </article>
+        )}
+      </Section>
+
       <Section id="educacion" title="Educación">
         {portfolio.education.map((item) => (
           <article className="entry" key={item.title}>
